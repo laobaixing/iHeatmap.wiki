@@ -1,4 +1,4 @@
-Generally, iHeatmap help researcher to build a heatmap through following step:
+Generally, iHeatmap help researchers to build a heatmap through following step:
 
 1) Import your data through file browser.
 ![Input your data ](https://github.com/laobaixing/iHeatmap/blob/master/Wiki-Image/Heatmap1.png)
